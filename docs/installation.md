@@ -2,7 +2,7 @@
 
 ## Documented reference environment
 
-The README records Python 3.12.10 and Streamlit 1.66.1 as a historical reference environment. Confirm availability and compatibility for the target OS before use. Port 8501 is the default local app port. The examples use synthetic/local SQLite data; DuckDB/Postgres are optional adaptations.
+The README records Python 3.12.10 and Streamlit 1.66.1 as a historical reference environment. The three app entrypoints import both Streamlit and pandas; `requirements.txt` declares Streamlit 1.66.1 and pandas directly. pandas is unpinned, so a lockfile remains outstanding. Port 8501 is the default local app port. The examples use synthetic/local SQLite data; DuckDB/Postgres are optional adaptations.
 
 ## Create an isolated environment
 
@@ -12,7 +12,7 @@ Linux/macOS:
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install "streamlit==1.66.1"
+python -m pip install -r requirements.txt
 streamlit --version
 ```
 
