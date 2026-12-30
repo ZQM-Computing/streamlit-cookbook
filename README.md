@@ -25,6 +25,10 @@ Automated checks cover only the paths and environments configured in this reposi
 
 Python developers building interactive data exploration apps, especially apps that present geospatial layers, filters, tables, and small local datasets.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 Fleet paths and versions below are a historical snapshot from the Oct 2026 creation wave; verify against the current fleet before use.
